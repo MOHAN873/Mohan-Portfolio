@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daggumati Mohan Sai | MERN Stack & IoT Mentor</title>
+  <meta name="description" content="Mentor & Full-Stack / Embedded Systems Engineer. B.Tech ECE (8.71 CGPA), NxtWave MERN Trainee, ex-TVS IoT Intern. Offering 1-on-1 mentorship in Web Dev, IoT, and ML.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Dynamic Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="nav-logo">
+        <div class="logo-badge">MS</div>
+        <span>Mohan Sai<span style="color: var(--accent-cyan)">.</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#mentorship" class="nav-link">Mentorship</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects & Demos</a></li>
+        <li><a href="#experience" class="nav-link">Timeline</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" title="Toggle Dark/Light Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <a href="#booking" class="btn btn-primary btn-sm open-booking-modal">
+          <i class="fa-solid fa-calendar-check"></i> Book Session
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="about">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="status-badge">
+          <span class="status-dot"></span> Available for 1-on-1 Technical Mentorship
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Mohan Sai</span>
+        </h1>
+
+        <div class="hero-subtitle">
+          Specializing in <span class="typing-text" id="typing-element"></span>
+        </div>
+
+        <p class="hero-description">
+          B.Tech ECE graduate from <strong>SRM IST (8.71/10 CGPA)</strong> and MERN Trainee at <strong>NxtWave</strong>. Experienced in bridging full-stack web applications with hardware IoT sensors & ML audio signal processing. Passionate about empowering aspiring developers.
+        </p>
+
+        <div class="hero-cta">
+          <button class="btn btn-primary open-booking-modal">
+            <i class="fa-solid fa-graduation-cap"></i> Book 1-on-1 Mentorship
+          </button>
+          <a href="#projects" class="btn btn-secondary">
+            <i class="fa-solid fa-code"></i> Explore Interactive Demos
+          </a>
+        </div>
+
+        <!-- Quick Stats Ribbon -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number">8.71</span>
+            <span class="stat-label">CGPA @ SRM IST</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">IoT Sensor Deployments</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Tech Languages</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">2+</span>
+            <span class="stat-label">End-to-End Systems</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="floating-badge badge-top-left">
+          <i class="fa-brands fa-react" style="color: var(--accent-cyan)"></i> MERN Full Stack
+        </div>
+        <div class="floating-badge badge-bottom-right">
+          <i class="fa-solid fa-microchip" style="color: var(--accent-purple)"></i> IoT & Embedded
+        </div>
+
+        <div class="profile-card">
+          <div class="avatar-wrapper">
+            <div class="avatar-img">
+              <i class="fa-solid fa-user-gear"></i>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h3 class="profile-name">Daggumati Mohan Sai</h3>
+            <p class="profile-tag">MERN Trainee & Hardware Specialist</p>
+            <div class="tech-pills">
+              <span class="pill">ReactJS</span>
+              <span class="pill">NodeJS</span>
+              <span class="pill">Python</span>
+              <span class="pill">Microcontrollers</span>
+              <span class="pill">FPGA</span>
+              <span class="pill">MySQL</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mentorship Programs -->
+  <section class="section" id="mentorship">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Empowering Developers</span>
+        <h2 class="section-title">Mentorship Programs</h2>
+        <p class="section-subtitle">Structured, hands-on guidance tailored to accelerate your technical growth and career readiness.</p>
+      </div>
+
+      <div class="mentorship-grid">
+        <div class="mentorship-card">
+          <div class="card-icon">
+            <i class="fa-brands fa-react"></i>
+          </div>
+          <h3 class="card-title">MERN Stack Mastery</h3>
+          <p class="card-desc">Master full-stack JavaScript from frontend component architecture in React to secure RESTful APIs with Node, Express, & MySQL.</p>
+          <ul class="feature-list">
+            <li class="feature-item"><i class="fa-solid fa-check"></i> JWT Auth & CRUD Workflows</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> REST API Design Principles</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Relational Database Sync</li>
+          </ul>
+          <button class="btn btn-outline btn-sm open-booking-modal" data-program="MERN Stack Mastery">Book Session</button>
+        </div>
+
+        <div class="mentorship-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-microchip"></i>
+          </div>
+          <h3 class="card-title">IoT & Embedded Systems</h3>
+          <p class="card-desc">Practical guidance on microcontroller programming, sensor telemetry, and hardware-software co-design principles based on TVS industry experience.</p>
+          <ul class="feature-list">
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Sensor Interfacing & Telemetry</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Microcontroller & FPGA Debug</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Embedded Performance Analysis</li>
+          </ul>
+          <button class="btn btn-outline btn-sm open-booking-modal" data-program="IoT & Embedded Systems">Book Session</button>
+        </div>
+
+        <div class="mentorship-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+          <h3 class="card-title">ML & Audio Signal Processing</h3>
+          <p class="card-desc">Learn feature extraction, Music Information Retrieval (MIR), classification algorithms, and hyperparameter tuning in Python.</p>
+          <ul class="feature-list">
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Signal Processing & MIR</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Feature Engineering & Pipeline</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Precision / Recall Evaluation</li>
+          </ul>
+          <button class="btn btn-outline btn-sm open-booking-modal" data-program="ML & Audio Signal Processing">Book Session</button>
+        </div>
+
+        <div class="mentorship-card">
+          <div class="card-icon">
+            <i class="fa-solid fa-compass-drafting"></i>
+          </div>
+          <h3 class="card-title">Project & Resume Guidance</h3>
+          <p class="card-desc">Get detailed 1-on-1 code reviews, resume optimization, portfolio strategy, and technical leadership coaching.</p>
+          <ul class="feature-list">
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Code Quality & Refactoring</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Resume & Portfolio Polish</li>
+            <li class="feature-item"><i class="fa-solid fa-check"></i> Leadership & Soft Skills</li>
+          </ul>
+          <button class="btn btn-outline btn-sm open-booking-modal" data-program="Project & Resume Guidance">Book Session</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Matrix -->
+  <section class="section" id="skills" style="background: rgba(18, 24, 36, 0.3)">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Technical Competencies</span>
+        <h2 class="section-title">Skill Matrix & Stack</h2>
+        <p class="section-subtitle">Proficiency across modern software frameworks, embedded hardware platforms, and engineering methodologies.</p>
+      </div>
+
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-filter="all">All Skills</button>
+        <button class="tab-btn" data-filter="programming">Programming & Web</button>
+        <button class="tab-btn" data-filter="hardware">Hardware & IoT</button>
+        <button class="tab-btn" data-filter="databases">Databases & Tools</button>
+        <button class="tab-btn" data-filter="soft">Soft Skills & Languages</button>
+      </div>
+
+      <div class="skills-grid" id="skills-container">
+        <!-- Javascript populated skill items -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase & Interactive Demos -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hands-on Engineering</span>
+        <h2 class="section-title">Projects & Interactive Demos</h2>
+        <p class="section-subtitle">Test out live in-browser simulations of key projects built with Web Audio signal processing and MERN architecture.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: EmoJam -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">MIR</span>
+              <span class="project-tag">ML</span>
+              <span class="project-tag">Web Audio</span>
+            </div>
+            <i class="fa-solid fa-music" style="color: var(--accent-cyan); font-size: 1.4rem;"></i>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">EmoJam: Emotion Music Recommender</h3>
+            <p class="project-desc">An ML-based emotion recognition system using audio feature extraction and signal classification algorithms to map user mood to music playlists.</p>
+            <ul class="project-bullets">
+              <li>Applied Music Information Retrieval (MIR) techniques for raw audio signal processing.</li>
+              <li>Boosted classifier precision, recall, and F1-scores via hyperparameter tuning.</li>
+              <li>Structured end-to-end dataset pipeline with cross-validation metrics.</li>
+            </ul>
+          </div>
+
+          <!-- Interactive Demo 1 -->
+          <div class="demo-container">
+            <div class="demo-title">
+              <i class="fa-solid fa-play"></i> Live Synthesizer & Emotion Demo
+            </div>
+
+            <div class="emojam-controls">
+              <button class="mood-btn active" data-mood="happy">
+                <span>😊</span> Happy
+              </button>
+              <button class="mood-btn" data-mood="calm">
+                <span>🌿</span> Relaxed
+              </button>
+              <button class="mood-btn" data-mood="energetic">
+                <span>⚡</span> Energetic
+              </button>
+              <button class="mood-btn" data-mood="melancholy">
+                <span>🌧️</span> Melancholic
+              </button>
+            </div>
+
+            <div class="audio-visualizer-box">
+              <canvas id="emojam-canvas"></canvas>
+            </div>
+
+            <div class="emojam-now-playing">
+              <span id="emojam-track-name">Track: Upbeat Synth Melody (Happy Mood)</span>
+              <button class="btn btn-outline btn-sm" id="emojam-play-btn" style="padding: 0.2rem 0.6rem; font-size: 0.75rem;">
+                <i class="fa-solid fa-pause"></i> Pause Tone
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Todos Web Application -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">REST API</span>
+            </div>
+            <i class="fa-solid fa-list-check" style="color: var(--accent-purple); font-size: 1.4rem;"></i>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">Full-Stack Todos Management App</h3>
+            <p class="project-desc">Comprehensive task management application featuring JWT authentication, RESTful APIs, relational MySQL database synchronization, and component-based UI.</p>
+            <ul class="project-bullets">
+              <li>Built Node.js & Express RESTful APIs for real-time CRUD task synchronization.</li>
+              <li>Integrated JWT token authentication for multi-user session state security.</li>
+              <li>Responsive React UI components for seamless cross-device performance.</li>
+            </ul>
+          </div>
+
+          <!-- Interactive Demo 2 -->
+          <div class="demo-container">
+            <div class="demo-title">
+              <i class="fa-solid fa-laptop-code"></i> Live Full-Stack CRUD Simulator
+            </div>
+
+            <div class="todo-demo-box">
+              <div class="jwt-badge">
+                <i class="fa-solid fa-shield-halved"></i> JWT Auth: <span style="color: var(--text-main)" id="jwt-token-preview">bearer_eyJhbGciOi...</span>
+              </div>
+
+              <div class="todo-input-row">
+                <input type="text" id="todo-input" placeholder="Add a new task..." value="Review React component state">
+                <button class="btn btn-primary btn-sm" id="todo-add-btn"><i class="fa-solid fa-plus"></i></button>
+              </div>
+
+              <div class="todo-list-items" id="todo-list-container">
+                <!-- Javascript populated tasks -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: TVS IoT Telemetry -->
+        <div class="project-card">
+          <div class="project-header">
+            <div class="project-tags">
+              <span class="project-tag">Microcontrollers</span>
+              <span class="project-tag">Telemetry</span>
+              <span class="project-tag">Automotive</span>
+            </div>
+            <i class="fa-solid fa-network-wired" style="color: var(--accent-emerald); font-size: 1.4rem;"></i>
+          </div>
+
+          <div class="project-body">
+            <h3 class="project-title">TVS Industrial IoT Telemetry</h3>
+            <p class="project-desc">Configured and deployed IoT sensor arrays for real-time telemetry monitoring, latency bottleneck diagnosis, and automotive hardware-software co-design.</p>
+            <ul class="project-bullets">
+              <li>Analyzed embedded system performance and IoT data pipelines under automotive load.</li>
+              <li>Programmed microcontrollers and sensor interfaces within an industrial IoT framework.</li>
+              <li>Documented system architecture and data flow diagrams for real-world deployments.</li>
+            </ul>
+          </div>
+
+          <!-- Visual Telemetry Card -->
+          <div class="demo-container">
+            <div class="demo-title">
+              <i class="fa-solid fa-gauge-high"></i> Sensor Telemetry Metrics
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+              <div style="background: rgba(255,255,255,0.03); padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Telemetry Latency</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: var(--accent-emerald); font-family: var(--font-code);">12.4 ms</div>
+              </div>
+              <div style="background: rgba(255,255,255,0.03); padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+                <div style="font-size: 0.75rem; color: var(--text-dim);">Active Sensors</div>
+                <div style="font-size: 1.1rem; font-weight: 700; color: var(--accent-cyan); font-family: var(--font-code);">16 Node Array</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Education Timeline -->
+  <section class="section" id="experience" style="background: rgba(18, 24, 36, 0.3)">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career Journey</span>
+        <h2 class="section-title">Education & Experience</h2>
+        <p class="section-subtitle">A timeline of academic excellence, industry internships, and leadership roles.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- NxtWave -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025 – PRESENT</span>
+            <h3 class="timeline-title">MERN Full Stack Development Trainee</h3>
+            <div class="timeline-company">NxtWave · Hyderabad, Telangana</div>
+            <p class="timeline-desc">Intensive full-stack development training focused on React.js, Node.js, Express, SQL/NoSQL databases, data structures, and production web deployment.</p>
+          </div>
+        </div>
+
+        <!-- SRM IST -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021 – 2025</span>
+            <h3 class="timeline-title">B.Tech – Electronics & Communication Engg.</h3>
+            <div class="timeline-company">SRM Institute of Science & Technology · CGPA: 8.71 / 10</div>
+            <p class="timeline-desc">Specialized in embedded systems, microcontrollers, signal processing, and computer science fundamentals. Maintained consistent academic excellence.</p>
+          </div>
+        </div>
+
+        <!-- TVS Internship -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">SEP 2022</span>
+            <h3 class="timeline-title">IoT Intern – Smart Devices</h3>
+            <div class="timeline-company">TVS Training & Services · IT / Software</div>
+            <p class="timeline-desc">Configured and deployed IoT sensor arrays for telemetry monitoring in automotive environments. Analyzed latency bottlenecks and documented hardware-software co-design architecture.</p>
+          </div>
+        </div>
+
+        <!-- Sri Viswasanthi 12th -->
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021</span>
+            <h3 class="timeline-title">12th Grade – CBSE (Percentage: 91.80%)</h3>
+            <div class="timeline-company">Sri Viswasanthi, Vuyyuru · Andhra Pradesh</div>
+            <p class="timeline-desc">Graduated with top academic honours in Mathematics, Physics, and Chemistry.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership & Community -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Leadership & Impact</span>
+        <h2 class="section-title">Activities & Community Work</h2>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+        <div class="mentorship-card">
+          <div class="card-icon" style="color: var(--accent-amber)">
+            <i class="fa-solid fa-trophy"></i>
+          </div>
+          <h3 class="card-title">Event Coordinator – Texas Event</h3>
+          <div style="font-size: 0.85rem; color: var(--accent-amber); font-weight: 600;">SRM Ramapuram</div>
+          <p class="card-desc">Spearheaded planning and execution of a university-level sports event, coordinating logistics, scheduling, and leading a cross-functional team of student volunteers.</p>
+        </div>
+
+        <div class="mentorship-card">
+          <div class="card-icon" style="color: var(--accent-pink)">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+          </div>
+          <h3 class="card-title">NSS Volunteer – National Service Scheme</h3>
+          <div style="font-size: 0.85rem; color: var(--accent-pink); font-weight: 600;">Social Responsibility Drive</div>
+          <p class="card-desc">Contributed to community outreach programs, civic engagement drives, and educational awareness workshops, developing strong team collaboration skills.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section class="section" style="background: rgba(18, 24, 36, 0.3)">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-title">Mentorship FAQs</h2>
+        <p class="section-subtitle">Common queries from mentees regarding session structure and guidance scope.</p>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How are 1-on-1 mentorship sessions structured?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            Sessions are 45 to 60 minutes long. We start by reviewing your specific goals or code bottlenecks, followed by interactive problem-solving, architectural walkthroughs, and action steps for your next milestone.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can you guide me on both Web Development and Embedded/IoT?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            Yes! With my background in B.Tech ECE (Hardware/IoT) and MERN Full Stack development, I specialize in bridging hardware devices with web dashboards, telemetry databases, and cloud APIs.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Will you review my resume and personal project code?</span>
+            <i class="fa-solid fa-chevron-down faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            Absolutely. You can request a dedicated session for line-by-line code review, GitHub repo structuring, and resume optimization tailored for tech roles.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Booking Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact & Book Guidance</h2>
+        <p class="section-subtitle">Have a question or want to discuss a customized mentorship plan? Reach out directly.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <h3>Let's Connect</h3>
+          <p style="color: var(--text-muted);">Feel free to message me for technical discussions, project feedback, or 1-on-1 mentorship bookings.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-detail">
+              <h4>Email</h4>
+              <a href="mailto:sivasaikiran830@gmail.com">sivasaikiran830@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-detail">
+              <h4>Phone</h4>
+              <a href="tel:+918247371827">+91 8247371827</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-detail">
+              <h4>Location</h4>
+              <p>G.Konduru, Andhra Pradesh, India</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Message Form -->
+        <form id="contact-form" onsubmit="handleContactSubmit(event)">
+          <div class="form-group">
+            <label for="contact-name">Your Name</label>
+            <input type="text" id="contact-name" class="form-control" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email Address</label>
+            <input type="email" id="contact-email" class="form-control" placeholder="name@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="contact-msg">Message / Query</label>
+            <textarea id="contact-msg" class="form-control" rows="4" placeholder="How can I help you in your learning journey?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="social-links">
+        <a href="https://linkedin.com/in/mohansaidaggumati" target="_blank" class="social-link" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+        <a href="https://github.com/MOHAN873" target="_blank" class="social-link" title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="mailto:sivasaikiran830@gmail.com" class="social-link" title="Email">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+      <p>© 2026 Daggumati Mohan Sai. All rights reserved. Designed with passion for technology and mentorship.</p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-overlay" id="booking-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close-btn">&times;</button>
+      <div style="text-align: center; margin-bottom: 1.5rem;">
+        <span style="color: var(--accent-cyan); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">1-on-1 Guidance</span>
+        <h3 style="font-size: 1.6rem; margin-top: 0.25rem;">Book Mentorship Session</h3>
+      </div>
+
+      <form id="booking-form" onsubmit="handleBookingSubmit(event)">
+        <div class="form-group">
+          <label for="mentee-name">Full Name</label>
+          <input type="text" id="mentee-name" class="form-control" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label for="mentee-email">Email Address</label>
+          <input type="email" id="mentee-email" class="form-control" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-program">Select Mentorship Track</label>
+          <select id="booking-program" class="form-control" required>
+            <option value="MERN Stack Mastery">MERN Stack Mastery (React, Node, MySQL)</option>
+            <option value="IoT & Embedded Systems">IoT & Embedded Systems (Hardware, Microcontrollers)</option>
+            <option value="ML & Audio Signal Processing">ML & Audio Signal Processing (Python, MIR)</option>
+            <option value="Project & Resume Guidance">Project Review & Resume Coaching</option>
+          </select>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div class="form-group">
+            <label for="booking-date">Preferred Date</label>
+            <input type="date" id="booking-date" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-time">Preferred Time Slot</label>
+            <select id="booking-time" class="form-control" required>
+              <option value="10:00 AM">10:00 AM IST</option>
+              <option value="02:00 PM">02:00 PM IST</option>
+              <option value="05:00 PM">05:00 PM IST</option>
+              <option value="08:00 PM">08:00 PM IST</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="booking-note">What specific goals would you like to cover?</label>
+          <textarea id="booking-note" class="form-control" rows="2" placeholder="e.g. Code review on React state, IoT sensor setup guide, etc."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">
+          <i class="fa-solid fa-check-circle"></i> Confirm Session Booking
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/app.js"></script>
+  <script src="js/demos.js"></script>
+  <script src="js/booking.js"></script>
+</body>
+</html>
